@@ -1,0 +1,6 @@
+﻿版本：《魔女之夜》Demo
+构建时间：2026-12-11
+git 提交：d4efa1c  feat(story): 第零夜序章 19 页
+引擎：Unity 2022.3.62f3c1
+构建日志：BUILD_RESULT=Succeeded errors=0
+内容范围：第零夜 ~ 第七夜 + 双结局（可完整通关）
