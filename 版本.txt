@@ -2,7 +2,8 @@
 构建时间：2026-12-21 (build_noprops.log)
 git 提交：fd2f07e  fix(scene): 清除残存几何占位 / 鬼打墙与商店门换美术门
 引擎：Unity 2022.3.62f3c1
-构建日志：BUILD_RESULT=Succeeded errors=0
+构建日志：BUILD_RESULT=Succeeded errors=0；WebGL BUILD_RESULT_WEBGL=Succeeded errors=0
 内容范围：第零夜 ~ 第七夜 + 双结局（可完整通关）
 
 [2026-12-21] e9e42f4 死亡后弹出 ESC 暂停菜单（回溯并继续 / 设置 / 保存进度 / 保存并返回主菜单）；修复暂停「返回游戏」按钮不生效；暂停说明文字框加高
+[52331ec] 每夜敌人/Boss 数值成长改为 +20%（原 +10%）：第 1 夜 ×1.0 → 第 7 夜 ×2.2；同步重出 WebGL 版
