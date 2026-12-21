@@ -1,3 +1,10 @@
+## WebGL 网页版（2026-12-21）
+
+- 输出：`Builds/WitchOfNight - WebGL/`（`index.html` 入口；压缩关闭，静态服务器可直跑）。重新构建：`Unity.exe -batchmode -nographics -quit -projectPath <工程> -executeMethod BuildScript.BuildWebGL -logFile build_webgl.log`。
+- 本地试跑：`python -m http.server 8765 --directory "Builds/WitchOfNight - WebGL"` 后开 `http://127.0.0.1:8765/index.html`（不能 file:// 直开）。
+- 上传：把 `魔女之夜_WebGL_2026-12-21.zip`（index.html 在根）传 Unity Play 或 itch.io；itch.io 用 HTML 类型项目、勾 This file will be played in the browser。
+- WebGL 注意：系统字体不可用 → 用 `Assets/Resources/Fonts/ui_cjk.ttf`（等线）内嵌；`stripEngineCode=false`（否则 IMGUI 默认皮肤被剥掉报 `GUI.DoSetSkin`）。改这两处见 `Glyphs.UiFont()` 与 `BuildScript.BuildWebGL()`。
+
 # 《魔女之夜》Unity Demo（第零夜 ~ 第三夜）
 
 > 深圳大学《计算机游戏设计》期末大作业 · 几何占位可玩 Demo
